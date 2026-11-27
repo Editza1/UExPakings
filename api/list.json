@@ -1,0 +1,1040 @@
+{
+  "Fortnite": {
+    "V1.2": {
+      "aes": "./AES/1.2.json",
+      "mapping": "none"
+    },
+    "V1.7": {
+      "aes": "./AES/1.7.json",
+      "mapping": "none"
+    },
+    "V1.7.1": {
+      "aes": "./AES/1.7.1.json",
+      "mapping": "none"
+    },
+    "V1.7.2": {
+      "aes": "./AES/1.7.2.json",
+      "mapping": "none"
+    },
+    "V1.8": {
+      "aes": "./AES/1.8.json",
+      "mapping": "none"
+    },
+    "V1.8.1": {
+      "aes": "./AES/1.8.1.json",
+      "mapping": "none"
+    },
+    "V1.8.2": {
+      "aes": "./AES/1.8.2.json",
+      "mapping": "none"
+    },
+    "V1.9": {
+      "aes": "./AES/1.9.json",
+      "mapping": "none"
+    },
+    "V1.9.1": {
+      "aes": "./AES/1.9.1.json",
+      "mapping": "none"
+    },
+    "V1.10": {
+      "aes": "./AES/1.10.json",
+      "mapping": "none"
+    },
+    "V1.11": {
+      "aes": "./AES/1.11.json",
+      "mapping": "none"
+    },
+    "V2.1.0": {
+      "aes": "./AES/2.1.0.json",
+      "mapping": "none"
+    },
+    "V2.2.0": {
+      "aes": "./AES/2.2.0.json",
+      "mapping": "none"
+    },
+    "V2.3.0": {
+      "aes": "./AES/2.3.0.json",
+      "mapping": "none"
+    },
+    "V2.3.2": {
+      "aes": "./AES/2.3.2.json",
+      "mapping": "none"
+    },
+    "V2.4.0": {
+      "aes": "./AES/2.4.0.json",
+      "mapping": "none"
+    },
+    "V2.4.2": {
+      "aes": "./AES/2.4.2.json",
+      "mapping": "none"
+    },
+    "V2.5.0": {
+      "aes": "./AES/2.5.0.json",
+      "mapping": "none"
+    },
+    "V3.00": {
+      "aes": "./AES/3.00.json",
+      "mapping": "none"
+    },
+    "V3.10": {
+      "aes": "./AES/3.10.json",
+      "mapping": "none"
+    },
+    "V3.20": {
+      "aes": "./AES/3.20.json",
+      "mapping": "none"
+    },
+    "V3.30": {
+      "aes": "./AES/3.30.json",
+      "mapping": "none"
+    },
+    "V3.40": {
+      "aes": "./AES/3.40.json",
+      "mapping": "none"
+    },
+    "V3.50": {
+      "aes": "./AES/3.50.json",
+      "mapping": "none"
+    },
+    "V3.60": {
+      "aes": "./AES/3.60.json",
+      "mapping": "none"
+    },
+    "V4.00": {
+      "aes": "./AES/4.00.json",
+      "mapping": "none"
+    },
+    "V4.10": {
+      "aes": "./AES/4.10.json",
+      "mapping": "none"
+    },
+    "V4.20": {
+      "aes": "./AES/4.20.json",
+      "mapping": "none"
+    },
+    "V4.40": {
+      "aes": "./AES/4.40.json",
+      "mapping": "none"
+    },
+    "V4.50": {
+      "aes": "./AES/4.50.json",
+      "mapping": "none"
+    },
+    "V5.00": {
+      "aes": "./AES/5.00.json",
+      "mapping": "none"
+    },
+    "V5.10": {
+      "aes": "./AES/5.10.json",
+      "mapping": "none"
+    },
+    "V5.20": {
+      "aes": "./AES/5.20.json",
+      "mapping": "none"
+    },
+    "V5.21": {
+      "aes": "./AES/5.21.json",
+      "mapping": "none"
+    },
+    "V5.30": {
+      "aes": "./AES/5.30.json",
+      "mapping": "none"
+    },
+    "V5.40": {
+      "aes": "./AES/5.40.json",
+      "mapping": "none"
+    },
+    "V5.41": {
+      "aes": "./AES/5.41.json",
+      "mapping": "none"
+    },
+    "V6.00": {
+      "aes": "./AES/6.00.json",
+      "mapping": "none"
+    },
+    "V6.01": {
+      "aes": "./AES/6.01.json",
+      "mapping": "none"
+    },
+    "V6.02": {
+      "aes": "./AES/6.02.json",
+      "mapping": "none"
+    },
+    "V6.10": {
+      "aes": "./AES/6.10.json",
+      "mapping": "none"
+    },
+    "V6.20": {
+      "aes": "./AES/6.20.json",
+      "mapping": "none"
+    },
+    "V6.21": {
+      "aes": "./AES/6.21.json",
+      "mapping": "none"
+    },
+    "V6.22": {
+      "aes": "./AES/6.22.json",
+      "mapping": "none"
+    },
+    "V6.30": {
+      "aes": "./AES/6.30.json",
+      "mapping": "none"
+    },
+    "V6.31": {
+      "aes": "./AES/6.31.json",
+      "mapping": "none"
+    },
+    "V7.00": {
+      "aes": "./AES/7.00.json",
+      "mapping": "none"
+    },
+    "V7.01": {
+      "aes": "./AES/7.01.json",
+      "mapping": "none"
+    },
+    "V7.10": {
+      "aes": "./AES/7.10.json",
+      "mapping": "none"
+    },
+    "V7.20": {
+      "aes": "./AES/7.20.json",
+      "mapping": "none"
+    },
+    "V7.30": {
+      "aes": "./AES/7.30.json",
+      "mapping": "none"
+    },
+    "V7.40": {
+      "aes": "./AES/7.40.json",
+      "mapping": "none"
+    },
+    "V8.00": {
+      "aes": "./AES/8.00.json",
+      "mapping": "none"
+    },
+    "V8.01": {
+      "aes": "./AES/8.01.json",
+      "mapping": "none"
+    },
+    "V8.10": {
+      "aes": "./AES/8.10.json",
+      "mapping": "none"
+    },
+    "V8.11": {
+      "aes": "./AES/8.11.json",
+      "mapping": "none"
+    },
+    "V8.20": {
+      "aes": "./AES/8.20.json",
+      "mapping": "none"
+    },
+    "V8.30": {
+      "aes": "./AES/8.30.json",
+      "mapping": "none"
+    },
+    "V8.40": {
+      "aes": "./AES/8.40.json",
+      "mapping": "none"
+    },
+    "V8.50": {
+      "aes": "./AES/8.50.json",
+      "mapping": "none"
+    },
+    "V8.51": {
+      "aes": "./AES/8.51.json",
+      "mapping": "none"
+    },
+    "V9.00": {
+      "aes": "./AES/9.00.json",
+      "mapping": "none"
+    },
+    "V9.01": {
+      "aes": "./AES/9.01.json",
+      "mapping": "none"
+    },
+    "V9.10": {
+      "aes": "./AES/9.10.json",
+      "mapping": "none"
+    },
+    "V9.20": {
+      "aes": "./AES/9.20.json",
+      "mapping": "none"
+    },
+    "V9.21": {
+      "aes": "./AES/9.21.json",
+      "mapping": "none"
+    },
+    "V9.30": {
+      "aes": "./AES/9.30.json",
+      "mapping": "none"
+    },
+    "V9.40": {
+      "aes": "./AES/9.40.json",
+      "mapping": "none"
+    },
+    "V9.41": {
+      "aes": "./AES/9.41.json",
+      "mapping": "none"
+    },
+    "V10.00": {
+      "aes": "./AES/10.00.json",
+      "mapping": "none"
+    },
+    "V10.10": {
+      "aes": "./AES/10.10.json",
+      "mapping": "none"
+    },
+    "V10.20": {
+      "aes": "./AES/10.20.json",
+      "mapping": "none"
+    },
+    "V10.30": {
+      "aes": "./AES/10.30.json",
+      "mapping": "none"
+    },
+    "V10.31": {
+      "aes": "./AES/10.31.json",
+      "mapping": "none"
+    },
+    "V10.40": {
+      "aes": "./AES/10.40.json",
+      "mapping": "none"
+    },
+    "V11.00": {
+      "aes": "./AES/11.00.json",
+      "mapping": "none"
+    },
+    "V11.01": {
+      "aes": "./AES/11.01.json",
+      "mapping": "none"
+    },
+    "V11.10": {
+      "aes": "./AES/11.10.json",
+      "mapping": "none"
+    },
+    "V11.11": {
+      "aes": "./AES/11.11.json",
+      "mapping": "none"
+    },
+    "V11.20": {
+      "aes": "./AES/11.20.json",
+      "mapping": "none"
+    },
+    "V11.21": {
+      "aes": "./AES/11.21.json",
+      "mapping": "none"
+    },
+    "V11.30": {
+      "aes": "./AES/11.30.json",
+      "mapping": "none"
+    },
+    "V11.31": {
+      "aes": "./AES/11.31.json",
+      "mapping": "none"
+    },
+    "V11.40": {
+      "aes": "./AES/11.40.json",
+      "mapping": "none"
+    },
+    "V11.50": {
+      "aes": "./AES/11.50.json",
+      "mapping": "none"
+    },
+    "V12.00": {
+      "aes": "./AES/12.00.json",
+      "mapping": "none"
+    },
+    "V12.10": {
+      "aes": "./AES/12.10.json",
+      "mapping": "none"
+    },
+    "V12.20": {
+      "aes": "./AES/12.20.json",
+      "mapping": "none"
+    },
+    "V12.21": {
+      "aes": "./AES/12.21.json",
+      "mapping": "none"
+    },
+    "V12.30": {
+      "aes": "./AES/12.30.json",
+      "mapping": "none"
+    },
+    "V12.40": {
+      "aes": "./AES/12.40.json",
+      "mapping": "none"
+    },
+    "V12.41": {
+      "aes": "./AES/12.41.json",
+      "mapping": "none"
+    },
+    "V12.50": {
+      "aes": "./AES/12.50.json",
+      "mapping": "none"
+    },
+    "V12.60": {
+      "aes": "./AES/12.60.json",
+      "mapping": "none"
+    },
+    "V12.61": {
+      "aes": "./AES/12.61.json",
+      "mapping": "none"
+    },
+    "V13.00": {
+      "aes": "./AES/13.00.json",
+      "mapping": "none"
+    },
+    "V13.20": {
+      "aes": "./AES/13.20.json",
+      "mapping": "none"
+    },
+    "V13.30": {
+      "aes": "./AES/13.30.json",
+      "mapping": "none"
+    },
+    "V13.40": {
+      "aes": "./AES/13.40.json",
+      "mapping": "none"
+    },
+    "V14.00": {
+      "aes": "./AES/14.00.json",
+      "mapping": "none"
+    },
+    "V14.10": {
+      "aes": "./AES/14.10.json",
+      "mapping": "none"
+    },
+    "V14.20": {
+      "aes": "./AES/14.20.json",
+      "mapping": "none"
+    },
+    "V14.30": {
+      "aes": "./AES/14.30.json",
+      "mapping": "none"
+    },
+    "V14.40": {
+      "aes": "./AES/14.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-14.40-CL-14550713-Windows_oo.usmap"
+    },
+    "V14.50": {
+      "aes": "./AES/14.50.json",
+      "mapping": "none"
+    },
+    "V14.60": {
+      "aes": "./AES/14.60.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-14.60-CL-.usmap"
+    },
+    "V15.00": {
+      "aes": "./AES/15.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-15.00-CL-14835335-Windows_oo.usmap"
+    },
+    "V15.10": {
+      "aes": "./AES/15.10.json",
+      "mapping": "none"
+    },
+    "V15.20": {
+      "aes": "./AES/15.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-15.20-CL-15070882-Windows_oo.usmap"
+    },
+    "V15.21": {
+      "aes": "./AES/15.21.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-15.21-CL-15083856-Windows_oo.usmap"
+    },
+    "V15.30": {
+      "aes": "./AES/15.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-15.30-CL-15341163-Windows_oo.usmap"
+    },
+    "V15.40": {
+      "aes": "./AES/15.40.json",
+      "mapping": "none"
+    },
+    "V15.50": {
+      "aes": "./AES/15.50.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-15.50-CL-15570449-Windows_oo.usmap"
+    },
+    "V16.00": {
+      "aes": "./AES/16.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-16.00-CL-15727376-Windows_oo.usmap"
+    },
+    "V16.10": {
+      "aes": "./AES/16.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-16.10-CL-15913292-Windows_oo.usmap"
+    },
+    "V16.20": {
+      "aes": "./AES/16.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-16.20-CL-16042441-Windows_oo.usmap"
+    },
+    "V16.30": {
+      "aes": "./AES/16.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-16.30-CL-16163563-Windows_oo.usmap"
+    },
+    "V16.40": {
+      "aes": "./AES/16.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-16.40-CL-16218553-Windows_oo.usmap"
+    },
+    "V16.50": {
+      "aes": "./AES/16.50.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-16.50-CL-br.usmap"
+    },
+    "V17.00": {
+      "aes": "./AES/17.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-17.00-CL-16593740-Windows_oo.usmap"
+    },
+    "V17.10": {
+      "aes": "./AES/17.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-17.10-CL-16745144-Windows_oo.usmap"
+    },
+    "V17.20": {
+      "aes": "./AES/17.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-17.20-CL-16868155-Windows_oo.usmap"
+    },
+    "V17.21": {
+      "aes": "./AES/17.21.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-17.21-CL-16967001-Windows_oo.usmap"
+    },
+    "V17.30": {
+      "aes": "./AES/17.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-17.30-CL-17004569-Windows_oo.usmap"
+    },
+    "V17.40": {
+      "aes": "./AES/17.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-17.40-CL-17269705-Windows_oo.usmap"
+    },
+    "V17.50": {
+      "aes": "./AES/17.50.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-17.50-CL-17388565-Windows_oo.usmap"
+    },
+    "V18.00": {
+      "aes": "./AES/18.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-18.00-CL-17519952-Windows_oo.usmap"
+    },
+    "V18.10": {
+      "aes": "./AES/18.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-18.10-CL-17661844-Windows_oo.usmap"
+    },
+    "V18.20": {
+      "aes": "./AES/18.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-18.20-CL-17792290-Windows_oo.usmap"
+    },
+    "V18.21": {
+      "aes": "./AES/18.21.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-18.21-CL-br.usmap"
+    },
+    "V18.30": {
+      "aes": "./AES/18.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-18.30-CL-17882303-Windows_oo.usmap"
+    },
+    "V18.40": {
+      "aes": "./AES/18.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-18.40-CL-18163738-Windows_oo.usmap"
+    },
+    "V19.00": {
+      "aes": "./AES/19.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-19.00-CL-18380290-Windows_oo.usmap"
+    },
+    "V19.01": {
+      "aes": "./AES/19.01.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-19.01-CL-18489740-Windows_oo.usmap"
+    },
+    "V19.10": {
+      "aes": "./AES/19.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-19.10-CL-18675304-Windows_oo.usmap"
+    },
+    "V19.20": {
+      "aes": "./AES/19.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-19.20-CL-oo.usmap"
+    },
+    "V19.30": {
+      "aes": "./AES/19.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-19.30-CL-19027703-Windows_oo.usmap"
+    },
+    "V19.40": {
+      "aes": "./AES/19.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-19.40-CL-19215531-Windows_oo.usmap"
+    },
+    "V20.00": {
+      "aes": "./AES/20.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-20.00-CL-19532288-Windows_oo.usmap"
+    },
+    "V20.10": {
+      "aes": "./AES/20.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-20.10-CL-19598943-Windows_oo.usmap"
+    },
+    "V20.20": {
+      "aes": "./AES/20.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-20.20-CL-19896998-Windows_oo.usmap"
+    },
+    "V20.30": {
+      "aes": "./AES/20.30.json",
+      "mapping": "none"
+    },
+    "V20.40": {
+      "aes": "./AES/20.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-20.40-CL-20244966-Windows_oo.usmap"
+    },
+    "V21.00": {
+      "aes": "./AES/21.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-21.00-CL-20463113-Windows_oo.usmap"
+    },
+    "V21.10": {
+      "aes": "./AES/21.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-21.10-CL-20829351-Windows_oo.usmap"
+    },
+    "V21.20": {
+      "aes": "./AES/21.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-21.20-CL-20978394-Windows_xx.usmap"
+    },
+    "V21.30": {
+      "aes": "./AES/21.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-21.30-CL-21088273-Android_oo.usmap"
+    },
+    "V21.40": {
+      "aes": "./AES/21.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-21.40-CL-21431554-Android_oo.usmap"
+    },
+    "V21.50": {
+      "aes": "./AES/21.50.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-21.50-CL-21657658-Windows_xx.usmap"
+    },
+    "V21.51": {
+      "aes": "./AES/21.51.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-21.51-CL-21735703-Windows_xx.usmap"
+    },
+    "V22.00": {
+      "aes": "./AES/22.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-22.00-CL-22107157-Android_oo.usmap"
+    },
+    "V22.10": {
+      "aes": "./AES/22.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-22.10-CL-22240570-Windows_xx.usmap"
+    },
+    "V22.20": {
+      "aes": "./AES/22.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-22.20-CL-22545427-Android_oo.usmap"
+    },
+    "V22.30": {
+      "aes": "./AES/22.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-22.30-CL-22854046-Android_oo.usmap"
+    },
+    "V22.40": {
+      "aes": "./AES/22.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-22.40-CL-23070899-Android_oo.usmap"
+    },
+    "V23.00": {
+      "aes": "./AES/23.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-23.00-CL-23281232-Android_oo.usmap"
+    },
+    "V23.10": {
+      "aes": "./AES/23.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-23.10-CL-23443094-Windows_xx.usmap"
+    },
+    "V23.20": {
+      "aes": "./AES/23.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-23.20-CL-23659353-Android_oo.usmap"
+    },
+    "V23.30": {
+      "aes": "./AES/23.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-23.30-CL-23901854-Android_oo.usmap"
+    },
+    "V23.40": {
+      "aes": "./AES/23.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-23.40-CL-24087481-Android_oo.usmap"
+    },
+    "V23.50": {
+      "aes": "./AES/23.50.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-23.50-CL-24376996-Android_oo.usmap"
+    },
+    "V24.00": {
+      "aes": "./AES/24.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-24.00-CL-24518431-Android_oo.usmap"
+    },
+    "V24.01": {
+      "aes": "./AES/24.01.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-24.01-CL-24665656-Android_oo.usmap"
+    },
+    "V24.10": {
+      "aes": "./AES/24.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-24.10-CL-24939793-Android_oo.usmap"
+    },
+    "V24.20": {
+      "aes": "./AES/24.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-24.20-CL-24939793-Android_oo.usmap"
+    },
+    "V24.30": {
+      "aes": "./AES/24.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-24.30-CL-25280217-Android_oo.usmap"
+    },
+    "V24.40": {
+      "aes": "./AES/24.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-24.40-CL-25420516-Windows_oo.usmap"
+    },
+    "V25.00": {
+      "aes": "./AES/25.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-25.00-CL-25695576-Android_oo.usmap"
+    },
+    "V25.10": {
+      "aes": "./AES/25.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-25.10-CL-26000958-Android_oo.usmap"
+    },
+    "V25.11": {
+      "aes": "./AES/25.11.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-25.11-CL-26227037-Android_oo.usmap"
+    },
+    "V25.20": {
+      "aes": "./AES/25.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-25.20-CL-26474516-Android_oo.usmap"
+    },
+    "V25.30": {
+      "aes": "./AES/25.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-25.30-CL-26867995-Android_oo.usmap"
+    },
+    "V26.00": {
+      "aes": "./AES/26.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-26.00-CL-27233190-Android_oo.usmap"
+    },
+    "V26.10": {
+      "aes": "./AES/26.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-26.10-CL-27665530-Android_oo.usmap"
+    },
+    "V26.20": {
+      "aes": "./AES/26.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-26.20-CL-28096793-Android_oo.usmap"
+    },
+    "V26.30": {
+      "aes": "./AES/26.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-26.30-CL-28520140-Android_oo.usmap"
+    },
+    "V27.00": {
+      "aes": "./AES/27.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-27.00-CL-29072303_oo.usmap"
+    },
+    "V27.10": {
+      "aes": "./AES/27.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-27.10-CL-29703186-Android_oo.usmap"
+    },
+    "V27.11": {
+      "aes": "./AES/27.11.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-27.11-CL-29739262-Android_oo.usmap"
+    },
+    "V28.00": {
+      "aes": "./AES/28.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-28.00-CL-29915848-Android_oo.usmap"
+    },
+    "V28.01": {
+      "aes": "./AES/28.01.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-28.01-CL-30106568-Android_oo.usmap"
+    },
+    "V28.10": {
+      "aes": "./AES/28.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-28.10-CL-30676362-Android_oo.usmap"
+    },
+    "V28.20": {
+      "aes": "./AES/28.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-28.20-CL-31165234-Windows_zs.usmap"
+    },
+    "V28.30": {
+      "aes": "./AES/28.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-28.30-CL-31511038-Android_oo.usmap"
+    },
+    "V29.00": {
+      "aes": "./AES/29.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-29.00-CL-31978752-Android_oo.usmap"
+    },
+    "V29.01": {
+      "aes": "./AES/29.01.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-29.01-CL-32236377-Android_oo.usmap"
+    },
+    "V29.10": {
+      "aes": "./AES/29.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-29.10-CL-32391220-Android_oo.usmap"
+    },
+    "V29.20": {
+      "aes": "./AES/29.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-29.20-CL-32716692-Windows_oo.usmap"
+    },
+    "V29.30": {
+      "aes": "./AES/29.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-29.30-CL-32982357-Windows_oo.usmap"
+    },
+    "V29.40": {
+      "aes": "./AES/29.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-29.40-CL-33291686-Windows_br.usmap"
+    },
+    "V30.00": {
+      "aes": "./AES/30.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-30.00-CL-33760522-Windows_oo.usmap"
+    },
+    "V30.10": {
+      "aes": "./AES/30.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-30.10-CL-34184790-Windows_zs.usmap"
+    },
+    "V30.20": {
+      "aes": "./AES/30.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-30.20-CL-34488544-Android_oo.usmap"
+    },
+    "V30.30": {
+      "aes": "./AES/30.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-30.30-CL-34891016-Windows_zs.usmap"
+    },
+    "V30.40": {
+      "aes": "./AES/30.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-30.40-CL-35235494-Windows_oo.usmap"
+    },
+    "V31.00": {
+      "aes": "./AES/31.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-31.00-CL-35447195-Windows_zs.usmap"
+    },
+    "V31.10": {
+      "aes": "./AES/31.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-31.10-CL-35815136-Android_oo.usmap"
+    },
+    "V31.20": {
+      "aes": "./AES/31.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-31.20-CL-36217724-Android_oo.usmap"
+    },
+    "V31.30": {
+      "aes": "./AES/31.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-31.30-CL-36600465-Windows_oo.usmap"
+    },
+    "V31.40": {
+      "aes": "./AES/31.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-31.40-CL-36874825-Windows_oo.usmap"
+    },
+    "V31.41": {
+      "aes": "./AES/31.41.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-31.41-CL-37324991-Windows_oo.usmap"
+    },
+    "V32.00": {
+      "aes": "./AES/32.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-32.00-CL-37505882-Windows_oo.usmap"
+    },
+    "V32.10": {
+      "aes": "./AES/32.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-32.10-CL-37958378-Windows_oo.usmap"
+    },
+    "V32.11": {
+      "aes": "./AES/32.11.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-32.11-CL-38202817-Windows_oo.usmap"
+    },
+    "V33.00": {
+      "aes": "./AES/33.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-33.00-CL-38324112-Windows_oo.usmap"
+    },
+    "V33.10": {
+      "aes": "./AES/33.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-33.10-CL-38630093-Windows_oo.usmap"
+    },
+    "V33.11": {
+      "aes": "./AES/33.11.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-33.11-CL-38773622-Windows_oo.usmap"
+    },
+    "V33.20": {
+      "aes": "./AES/33.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-33.20-CL-39082670-Windows_oo.usmap"
+    },
+    "V33.30": {
+      "aes": "./AES/33.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-33.30-CL-39435251-Windows_oo.usmap"
+    },
+    "V34.00": {
+      "aes": "./AES/34.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-34.00-CL-40085084-Windows_oo.usmap"
+    },
+    "V34.10": {
+      "aes": "./AES/34.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-34.10-CL-40567068-Windows_oo.usmap"
+    },
+    "V34.20": {
+      "aes": "./AES/34.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-34.20-CL-40965447-Windows_oo.usmap"
+    },
+    "V34.21": {
+      "aes": "./AES/34.21.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-34.21-CL-41092960-Windows_oo.usmap"
+    },
+    "V34.30": {
+      "aes": "./AES/34.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-34.30-CL-41387772-Windows_oo.usmap"
+    },
+    "V34.40": {
+      "aes": "./AES/34.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-34.40-CL-41753727-Windows_oo.usmap"
+    },
+    "V35.00": {
+      "aes": "./AES/35.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-35.00-CL-41994699-Windows_oo.usmap"
+    },
+    "V35.10": {
+      "aes": "./AES/35.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-35.10-CL-42476511-Windows_oo.usmap"
+    },
+    "V35.20": {
+      "aes": "./AES/35.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-35.20-CL-42911808-Windows_oo.usmap"
+    },
+    "V36.00": {
+      "aes": "./AES/36.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-36.00-CL-43214806-Windows_oo.usmap"
+    },
+    "V36.10": {
+      "aes": "./AES/36.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-36.10-CL-43486998-Windows_oo.usmap"
+    },
+    "V36.20": {
+      "aes": "./AES/36.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-36.20-CL-43847582-Windows_oo.usmap"
+    },
+    "V36.30": {
+      "aes": "./AES/36.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-36.30-CL-44367537-Windows_oo.usmap"
+    },
+    "V37.00": {
+      "aes": "./AES/37.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-37.00-CL-44501951-Windows_oo.usmap"
+    },
+    "V37.10": {
+      "aes": "./AES/37.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-37.10-CL-45056983-Windows_oo.usmap"
+    },
+    "V37.20": {
+      "aes": "./AES/37.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-37.20-CL-45566402-Windows_oo.usmap"
+    },
+    "V37.30": {
+      "aes": "./AES/37.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-37.30-CL-45814998-Windows_xx.usmap"
+    },
+    "V37.31": {
+      "aes": "./AES/37.31.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-37.31-CL-46047957-Windows_oo.usmap"
+    },
+    "V37.40": {
+      "aes": "./AES/37.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-37.40-CL-46295673-Windows_oo.usmap"
+    },
+    "V37.50": {
+      "aes": "./AES/37.50.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-37.50-CL-46968237-Windows_zs.usmap"
+    },
+    "V37.51": {
+      "aes": "./AES/37.51.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-37.51-CL-46968237-Windows_zs.usmap"
+    },
+    "V38.00": {
+      "aes": "./AES/38.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-38.00-CL-47291259_zs.usmap"
+    },
+    "V38.10": {
+      "aes": "./AES/38.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-38.10-CL-47888945_zs.usmap"
+    },
+    "V38.11": {
+      "aes": "./AES/38.11.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-38.11-CL-48390828_zs.usmap"
+    },
+    "V39.00": {
+      "aes": "./AES/39.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-39.00-CL-48444883_zs.usmap"
+    },
+    "V39.10": {
+      "aes": "./AES/39.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-39.10-CL-48971054_zs.usmap"
+    },
+    "V39.11": {
+      "aes": "./AES/39.11.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-39.11-CL-49242330_zs.usmap"
+    },
+    "V39.20": {
+      "aes": "./AES/39.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-39.20-CL-49564179_zs.usmap"
+    },
+    "V39.30": {
+      "aes": "./AES/39.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-39.30-CL-50141518_zs.usmap"
+    },
+    "V39.40": {
+      "aes": "./AES/39.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-39.40-CL-50577083_zs.usmap"
+    },
+    "V39.50": {
+      "aes": "./AES/39.50.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-39.50-CL-50854790_zs.usmap"
+    },
+    "V39.51": {
+      "aes": "./AES/39.51.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-39.51-CL-51287198_zs.usmap"
+    },
+    "V40.00": {
+      "aes": "./AES/40.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-40.00-CL-51746096_zs.usmap"
+    },
+    "V40.10": {
+      "aes": "./AES/40.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-40.10-CL-52157884_zs.usmap"
+    },
+    "V40.20": {
+      "aes": "./AES/40.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-40.20-CL-52463280_zs.usmap"
+    },
+    "V40.30": {
+      "aes": "./AES/40.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-40.30-CL-53093531_zs.usmap"
+    },
+    "V40.40": {
+      "aes": "./AES/40.40.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-40.40-CL-53683214_zs.usmap"
+    },
+    "V40.41": {
+      "aes": "./AES/40.41.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-40.41-CL-54326946.usmap"
+    },
+    "V41.00": {
+      "aes": "./AES/41.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-41.00-CL-54618515.usmap"
+    },
+    "V41.10": {
+      "aes": "./AES/41.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-41.10-CL-55227503-Windows.usmap"
+    },
+    "V41.20": {
+      "aes": "./AES/41.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-41.20-CL-55550516-Windows.usmap"
+    },
+    "V41.30": {
+      "aes": "./AES/41.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-41.30-CL-55979764-Windows.usmap"
+    },
+    "V42.00": {
+      "aes": "./AES/42.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-42.00-CL-56878558-Windows.usmap"
+    },
+    "V42.10": {
+      "aes": "./AES/42.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-42.10-CL-57566230.usmap"
+    },
+    "V42.20": {
+      "aes": "./AES/42.20.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-42.20-CL-58011042-Windows.usmap"
+    },
+    "V42.30": {
+      "aes": "./AES/42.30.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-42.30-CL-58557680-Windows.usmap"
+    },
+    "V42.40": {
+      "aes": "./AES/42.40.json",
+      "mapping": "none"
+    },
+    "V43.00": {
+      "aes": "./AES/43.00.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-43.00-CL-59596594-Windows.usmap"
+    },
+    "V43.10": {
+      "aes": "./AES/43.10.json",
+      "mapping": "./MAPPINGS/++Fortnite+Release-43.10-CL-60118918-Windows.usmap"
+    },
+    "V43.11": {
+      "aes": "./AES/43.11.json",
+      "mapping": "none"
+    }
+  }
+}
