@@ -1,4 +1,5 @@
 {
+  "api": "https://raw.githubusercontent.com/Editza1/UExPakings/refs/heads/main/api/",
   "Fortnite": {
     "V1.2": {
       "aes": "./AES/1.2.json",
