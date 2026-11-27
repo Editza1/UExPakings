@@ -3,7 +3,7 @@
 A simple archive of AES keys and mapping files for **UExplorer**.
 
 ## Structure
-
+- `api/list.json` - Entire json list of the files
 - `api/AES/` — Archived AES keys
 - `api/MAPPINGS/` — Mapping files
 
